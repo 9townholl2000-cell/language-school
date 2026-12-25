@@ -1,0 +1,17 @@
+{
+  "name": "language-school",
+  "version": "1.0.0",
+  "description": "Школа иностранных языков: управление списком курсов",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "build": "tailwindcss -i src/input.css -o public/css/style.css --minify",
+    "prestart": "npm run build",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "express": "^5.3.0",
+    "tailwindcss": "^4.3.5"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules
+public/css/style.css
+.git
+.gitignore
+Dockerfile
+.dockerignore
+.env
+*.log
